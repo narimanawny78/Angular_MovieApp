@@ -1,0 +1,4 @@
+export const environment = {
+  // token : 'eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJiYTMzYTUyZmJkYWY2YmFkYjY1ODczZjk0Njc5ZmMzYiIsIm5iZiI6MTc1MjQwNDg3MS44MDE5OTk4LCJzdWIiOiI2ODczOTM4N2ZjN2Q4NTZiYjZhOTg3NTIiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.AqPUJ4slwTBD7fo6TF65w_VDSwCF3lWkXwU4ZEt3Ae8',
+  token : 'ba33a52fbdaf6badb65873f94679fc3b',
+};

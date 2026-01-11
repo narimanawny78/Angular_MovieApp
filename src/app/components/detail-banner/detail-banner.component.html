@@ -1,0 +1,8 @@
+@if(config){
+<div class="detail-banner-container" [ngStyle]="{'background-image': 'url(' + config.img + ')'}">
+  <div class="overlay-section">
+    <p><span (click)="open('')">Mailehereko</span> / <span (click)="open(config.path)"> {{config.pageName}}</span></p>
+    <p class="title">{{config.title}}</p>
+  </div>
+</div>
+}

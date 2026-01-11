@@ -1,0 +1,27 @@
+<div class="home-container">
+  <div class="home-content">
+
+    <div class="title-container">
+      <p class="mini-title">Mailehereko</p>
+      <p class="title">
+        {{ title }} <span>{{movieCards.length}}</span>
+      </p>
+    </div>
+
+    <div class="search-section">
+      <app-input />
+    </div>
+
+    <div class="segmented-control-section">
+      <app-segmented-cotrol [config]="segments" />
+    </div>
+
+    <div class="movie-cards-section">
+      @for (item of movieCards; track $index) {
+        <div class="movie-card">
+          <app-movie-card [config]="item" />
+        </div>
+      }
+    </div>
+  </div>
+</div>

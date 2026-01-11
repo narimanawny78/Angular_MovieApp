@@ -1,0 +1,16 @@
+<app-nav-bar/>
+
+<app-segmented-cotrol [config]="segments"/>
+
+<app-input/>
+
+<app-rate-chip [rate]="6.901"  [placeDecimals]="2" />
+
+
+<div class="movie-section">
+  @for (item of movieCards; track $index) {
+    <div class="movie-card">
+      <app-movie-card [config]="item"></app-movie-card>
+    </div>
+  }
+</div>

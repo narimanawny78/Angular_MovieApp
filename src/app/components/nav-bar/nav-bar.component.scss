@@ -1,0 +1,50 @@
+@import '../../../themes/theme.scss';
+
+.nav-bar-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 18px 0px;
+  background: rgba(#121829,0.93);
+  .nav-content{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+  }
+
+  .logo-section{
+    width: 40px;
+    height: 40px;
+    background-image: url(../../../assets/img/logo.png);
+    background-repeat:no-repeat;
+    cursor: pointer;
+  }
+
+  ul{
+    display:flex;
+    column-gap:29px;
+    align-items: center;
+
+    li{
+      list-style:none;
+      color: $app-text-gray;
+      font-size: 18px;
+      font-weight:bold;
+      display: flex;
+      align-items: center;
+      column-gap: 9px;
+      cursor: pointer;
+      i{
+        color: $app-text-gray;
+      }
+    }
+
+    .active-item{
+      color: $app-primary;
+      i{
+        color: $app-primary;
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+<div class="nav-bar-container">
+  <div class="nav-content">
+    <div (click)="homePage()" class="logo-section"></div>
+    @if (navItems && navItems.length > 0) {
+    <ul>
+      @for (nav of navItems; track $index) {
+        <li [ngClass]="{'active-item': nav.active}" (click)="selectedItem(nav)">{{nav.name}}
+           @if (nav.icon) {
+           <li class="{{nav.icon}}"></li>
+            }
+      </li>
+      }
+    </ul>
+    }
+
+  </div>
+</div>
